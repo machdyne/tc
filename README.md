@@ -58,7 +58,7 @@ $ make verify
 
 ## Contributing
 
-The top contributors will receive a free physical copy of the book when it's completed.
+The top contributors will receive a free physical copy of the next revision of the book.
 
 The book is written in Markdown located in the `chapters` directory.
 
